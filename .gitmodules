@@ -1,0 +1,16 @@
+[submodule "nuttx"]
+	path = nuttx
+	url = git@github.com:tyryuy/nuttx.git
+	branch = master
+[submodule "apps"]
+	path = apps
+	url = git@github.com:tyryuy/nuttx-apps.git
+	branch = master
+[submodule "uf2"]
+	path = uf2
+	url = git@github.com:microsoft/uf2.git
+	branch = master
+[submodule "executorch"]
+	path = executorch
+	url = git@github.com:tyryuy/executorch.git
+	branch = main
